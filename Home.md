@@ -1,5 +1,5 @@
 # JEvent
-## Example:
+## Example
 ```java
 public class MyEvent extends Event {
 	private String name;
